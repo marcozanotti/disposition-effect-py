@@ -105,6 +105,10 @@ uv run python tools/build_datasets.py <temporary folder>
 
 ## References
 
+- Ballestra, L. V., Guizzardi, A., Mazzucchelli, L. (2024). [Integrating narrow and wide framing
+  disposition effect: A novel approach incorporating perceived risk and realized asset
+  performance](https://doi.org/10.1016/j.jebo.2024.02.028). *Journal of Economic Behavior &
+  Organization*, 220, 422-432
 - Mazzucchelli, L., Zanotti, M., et al. (2026). [Do Short Exposure and Systematic Risk Exposure
   Drive Asymmetries in the Disposition Effect?](https://arxiv.org/abs/2605.00016) arXiv
 
