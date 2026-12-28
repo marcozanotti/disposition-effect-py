@@ -8,7 +8,7 @@ import polars as pl
 import pytest
 from polars.testing import assert_frame_equal
 
-import disposition_effect as de
+import dispositionEffect as de
 from conftest import MANIFEST, REFERENCE, read_reference
 
 ARGS = {

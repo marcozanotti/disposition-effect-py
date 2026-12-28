@@ -8,8 +8,8 @@ import polars as pl
 import pytest
 from polars.testing import assert_frame_equal, assert_series_equal
 
-import disposition_effect as de
-from disposition_effect._disposition import scalar_effect
+import dispositionEffect as de
+from dispositionEffect._disposition import scalar_effect
 
 
 def at(text, tz=None):

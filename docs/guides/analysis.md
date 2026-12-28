@@ -5,7 +5,7 @@ This guide uses the real transactions of 10 investors on 337 assets, from 2010 t
 ```python
 import polars as pl
 
-import disposition_effect as de
+import dispositionEffect as de
 
 data = de.datasets.de_analysis()
 print(data.transactions.group_by("investor").len().sort("investor"))
@@ -103,7 +103,7 @@ from multiprocessing import get_context
 
 import polars as pl
 
-import disposition_effect as de
+import dispositionEffect as de
 
 prices = None
 

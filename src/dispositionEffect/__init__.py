@@ -29,7 +29,7 @@ from ._portfolio import PortfolioResult, evaluate_portfolio, portfolio_compute
 from ._prices import closest_market_price
 from ._time import difftime_financial
 
-__version__ = version("disposition-effect")
+__version__ = version("dispositionEffect")
 
 __all__ = [
     "PortfolioResult",

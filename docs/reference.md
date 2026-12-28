@@ -2,39 +2,39 @@
 
 ## Gains and losses of an investor
 
-::: disposition_effect.portfolio_compute
-::: disposition_effect.PortfolioResult
+::: dispositionEffect.portfolio_compute
+::: dispositionEffect.PortfolioResult
 
 ## Disposition effect
 
-::: disposition_effect.disposition_compute
-::: disposition_effect.disposition_summary
-::: disposition_effect.disposition_compute_ts
-::: disposition_effect.disposition_summary_ts
-::: disposition_effect.disposition_effect
-::: disposition_effect.disposition_difference
+::: dispositionEffect.disposition_compute
+::: dispositionEffect.disposition_summary
+::: dispositionEffect.disposition_compute_ts
+::: dispositionEffect.disposition_summary_ts
+::: dispositionEffect.disposition_effect
+::: dispositionEffect.disposition_difference
 
 ## Single transactions
 
-::: disposition_effect.gains_losses
-::: disposition_effect.evaluate_portfolio
-::: disposition_effect.closest_market_price
-::: disposition_effect.difftime_financial
+::: dispositionEffect.gains_losses
+::: dispositionEffect.evaluate_portfolio
+::: dispositionEffect.closest_market_price
+::: dispositionEffect.difftime_financial
 
 ## Single positions
 
-::: disposition_effect.realized_compute
-::: disposition_effect.realized_empty
-::: disposition_effect.realized_count
-::: disposition_effect.realized_total
-::: disposition_effect.realized_value
-::: disposition_effect.realized_duration
-::: disposition_effect.paper_compute
-::: disposition_effect.paper_count
-::: disposition_effect.paper_total
-::: disposition_effect.paper_value
-::: disposition_effect.paper_duration
+::: dispositionEffect.realized_compute
+::: dispositionEffect.realized_empty
+::: dispositionEffect.realized_count
+::: dispositionEffect.realized_total
+::: dispositionEffect.realized_value
+::: dispositionEffect.realized_duration
+::: dispositionEffect.paper_compute
+::: dispositionEffect.paper_count
+::: dispositionEffect.paper_total
+::: dispositionEffect.paper_value
+::: dispositionEffect.paper_duration
 
 ## Datasets
 
-::: disposition_effect.datasets
+::: dispositionEffect.datasets

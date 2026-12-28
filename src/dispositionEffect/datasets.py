@@ -25,7 +25,7 @@ class DEAnalysis(NamedTuple):
 
 
 def _load(name: str) -> pl.DataFrame:
-    with as_file(files("disposition_effect") / "data" / f"{name}.parquet") as path:
+    with as_file(files("dispositionEffect") / "data" / f"{name}.parquet") as path:
         return pl.read_parquet(path)
 
 

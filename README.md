@@ -1,4 +1,4 @@
-# disposition-effect <a href="https://marcozanotti.github.io/disposition-effect-py/"><img src="docs/images/logo.png" align="right" width="160" alt="disposition-effect logo"></a>
+# dispositionEffect <a href="https://marcozanotti.github.io/disposition-effect-py/"><img src="docs/images/logo.png" align="right" width="160" alt="dispositionEffect logo"></a>
 
 Evaluate the presence of the disposition effect in the behaviour of an investor, based only on
 their transactions and on the market prices of the traded assets.
@@ -19,7 +19,7 @@ The package is not on PyPI yet. Install it from GitHub:
 pip install "git+https://github.com/marcozanotti/disposition-effect-py"
 
 # to also use pandas data frames as input
-pip install "disposition-effect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
+pip install "dispositionEffect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
 ```
 
 It requires Python 3.11 or later.
@@ -27,7 +27,7 @@ It requires Python 3.11 or later.
 ## Quick start
 
 ```python
-import disposition_effect as de
+import dispositionEffect as de
 
 transactions = de.datasets.investor()
 market_prices = de.datasets.marketprices()
@@ -99,12 +99,8 @@ uv run python tools/build_datasets.py <temporary folder>
 
 ## References
 
-- Mazzucchelli, 2022, *An Analysis of Short Selling and Volatility Impact on the Disposition
-  Effect* (working paper)
-- Filippin, Mazzucchelli, and Zanotti, 2022, *Portfolio driven disposition effect: the wide
-  framing approach* (working paper)
-- Mazzucchelli, and Zanotti, 2022, *Mean reverting expectations to rationalize the disposition
-  effect* (working paper)
+- Mazzucchelli, L., Zanotti, M., et al. (2026). [Do Short Exposure and Systematic Risk Exposure
+  Drive Asymmetries in the Disposition Effect?](https://arxiv.org/abs/2605.00016) arXiv
 
 ## Licence
 

@@ -4,7 +4,7 @@ from pathlib import Path
 import polars as pl
 import pytest
 
-from disposition_effect import datasets
+from dispositionEffect import datasets
 
 REFERENCE = Path(__file__).parent / "reference"
 MANIFEST = json.loads((REFERENCE / "manifest.json").read_text())

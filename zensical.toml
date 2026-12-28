@@ -1,5 +1,5 @@
 [project]
-site_name = "disposition-effect"
+site_name = "dispositionEffect"
 site_url = "https://marcozanotti.github.io/disposition-effect-py/"
 site_description = "Analysis of the disposition effect on financial portfolios, in Python"
 site_author = "Lorenzo Mazzucchelli, Marco Zanotti"
@@ -8,7 +8,7 @@ repo_url = "https://github.com/marcozanotti/disposition-effect-py"
 repo_name = "marcozanotti/disposition-effect-py"
 nav = [
   { "Home" = "index.md" },
-  { "Reference" = "reference.md" },
+  { "API" = "reference.md" },
   { "Guides" = [
     { "Getting started" = "guides/getting-started.md" },
     { "Analysis of the disposition effect" = "guides/analysis.md" },

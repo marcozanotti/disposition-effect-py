@@ -44,4 +44,4 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
       - run: uv build
-      - run: uv run --isolated --no-project --with dist/*.whl python -c "import disposition_effect as de; print(de.portfolio_compute(de.datasets.investor(), de.datasets.marketprices()))"
+      - run: uv run --isolated --no-project --with dist/*.whl python -c "import dispositionEffect as de; print(de.portfolio_compute(de.datasets.investor(), de.datasets.marketprices()))"

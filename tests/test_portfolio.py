@@ -10,7 +10,7 @@ import polars as pl
 import pytest
 from polars.testing import assert_frame_equal
 
-import disposition_effect as de
+import dispositionEffect as de
 
 
 def naive(df):
@@ -41,7 +41,7 @@ import sys
 sys.modules["pandas"] = None
 sys.modules["pyarrow"] = None
 sys.modules["numpy"] = None
-import disposition_effect as de
+import dispositionEffect as de
 res = de.portfolio_compute(de.datasets.investor(), de.datasets.marketprices(), method="all")
 assert de.disposition_summary(res.portfolio).height == 8
 """
@@ -153,6 +153,6 @@ def test_warnings(investor, marketprices):
 
 
 def test_inexact_prices_are_logged(investor, marketprices, caplog):
-    with caplog.at_level(logging.INFO, logger="disposition_effect"):
+    with caplog.at_level(logging.INFO, logger="dispositionEffect"):
         de.portfolio_compute(investor, marketprices, exact_market_prices=False)
     assert "unreliable" in caplog.text

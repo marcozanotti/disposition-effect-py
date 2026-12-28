@@ -27,7 +27,7 @@ from ._gains import KINDS, METHODS, Position, Row, Trade, compute_gains, methods
 from ._prices import PRICE_COLUMNS, PriceIndex
 from ._time import parse_threshold
 
-logger = logging.getLogger("disposition_effect")
+logger = logging.getLogger("dispositionEffect")
 
 TRANSACTION_COLUMNS = ("investor", "type", "asset", "quantity", "price", "datetime")
 _Results = dict[str, Row | None]

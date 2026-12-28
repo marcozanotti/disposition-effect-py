@@ -4,7 +4,7 @@ With `time_series_de=True`, `portfolio_compute` also computes the disposition ef
 transaction. It is available for the methods `"count"`, `"value"` and `"all"`.
 
 ```python
-import disposition_effect as de
+import dispositionEffect as de
 
 transactions = de.datasets.investor()
 market_prices = de.datasets.marketprices()

@@ -13,7 +13,7 @@ Two data frames are needed, in either Polars or pandas.
 Quantities are positive for sells too, and rows must be sorted by time.
 
 ```python
-import disposition_effect as de
+import dispositionEffect as de
 
 transactions = de.datasets.investor()
 print(transactions.head())

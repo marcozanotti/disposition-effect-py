@@ -1,6 +1,6 @@
-# disposition-effect
+# dispositionEffect
 
-![disposition-effect logo](images/logo.png){ align=right width=180 }
+![dispositionEffect logo](images/logo.png){ align=right width=180 }
 
 Evaluate the presence of the disposition effect in the behaviour of an investor, based only on
 their transactions and on the market prices of the traded assets.
@@ -21,7 +21,7 @@ The package is not on PyPI yet. Install it from GitHub:
 pip install "git+https://github.com/marcozanotti/disposition-effect-py"
 
 # to also use pandas data frames as input
-pip install "disposition-effect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
+pip install "dispositionEffect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
 ```
 
 It requires Python 3.11 or later.
@@ -29,7 +29,7 @@ It requires Python 3.11 or later.
 ## Quick start
 
 ```python
-import disposition_effect as de
+import dispositionEffect as de
 
 transactions = de.datasets.investor()
 market_prices = de.datasets.marketprices()
@@ -50,11 +50,11 @@ Inputs can be Polars or pandas data frames. Results are always Polars data frame
 
 | Function | Use |
 |---|---|
-| [`portfolio_compute`][disposition_effect.portfolio_compute] | Gains and losses of an investor, from transactions and market prices |
-| [`disposition_compute`][disposition_effect.disposition_compute] | Disposition effect of each asset, or of the investor |
-| [`disposition_summary`][disposition_effect.disposition_summary] | Summary statistics |
-| [`disposition_effect`][disposition_effect.disposition_effect], [`disposition_difference`][disposition_effect.disposition_difference] | The formulas, on numbers or series |
-| [`gains_losses`][disposition_effect.gains_losses] | Gains and losses at a single transaction, for advanced uses |
+| [`portfolio_compute`][dispositionEffect.portfolio_compute] | Gains and losses of an investor, from transactions and market prices |
+| [`disposition_compute`][dispositionEffect.disposition_compute] | Disposition effect of each asset, or of the investor |
+| [`disposition_summary`][dispositionEffect.disposition_summary] | Summary statistics |
+| [`disposition_effect`][dispositionEffect.disposition_effect], [`disposition_difference`][dispositionEffect.disposition_difference] | The formulas, on numbers or series |
+| [`gains_losses`][dispositionEffect.gains_losses] | Gains and losses at a single transaction, for advanced uses |
 
 The [reference](reference.md) describes all the functions and the datasets.
 
@@ -70,20 +70,8 @@ Coming from R? See the
 
 ## References
 
-- Mazzucchelli, 2022, *An Analysis of Short Selling and Volatility Impact on the Disposition
-  Effect* (working paper)
-- Filippin, Mazzucchelli, and Zanotti, 2022, *Portfolio driven disposition effect: the wide
-  framing approach* (working paper)
-- Mazzucchelli, and Zanotti, 2022, *Mean reverting expectations to rationalize the disposition
-  effect* (working paper)
-
-## Citation
-
-To cite the package in publications, use:
-
-> Mazzucchelli L., Zanotti M. (2026). *disposition-effect: Analysis of the disposition effect on
-> financial portfolios*. Python package version 0.1.0.
-> <https://github.com/marcozanotti/disposition-effect-py>
+- Mazzucchelli, L., Zanotti, M., et al. (2026). [Do Short Exposure and Systematic Risk Exposure
+  Drive Asymmetries in the Disposition Effect?](https://arxiv.org/abs/2605.00016) arXiv
 
 ## Getting help
 

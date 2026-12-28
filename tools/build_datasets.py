@@ -8,7 +8,7 @@ from pathlib import Path
 
 import polars as pl
 
-DATA = Path(__file__).parents[1] / "src" / "disposition_effect" / "data"
+DATA = Path(__file__).parents[1] / "src" / "dispositionEffect" / "data"
 
 for path in sorted(Path(sys.argv[1]).glob("*.csv")):
     text = {"investor": pl.String, "type": pl.String, "asset": pl.String, "datetime": pl.String}

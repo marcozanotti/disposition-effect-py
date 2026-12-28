@@ -2,7 +2,7 @@
 
 import time
 
-import disposition_effect as de
+import dispositionEffect as de
 
 data = de.datasets.de_analysis()
 investors = data.transactions.partition_by("investor", maintain_order=True)
