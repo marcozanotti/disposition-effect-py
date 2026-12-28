@@ -29,19 +29,21 @@ dependencies = [
 pandas = ["pandas>=2.0", "pyarrow>=14"]
 
 [project.urls]
+Homepage = "https://marcozanotti.github.io/disposition-effect-py/"
+Documentation = "https://marcozanotti.github.io/disposition-effect-py/"
 Repository = "https://github.com/marcozanotti/disposition-effect-py"
 Issues = "https://github.com/marcozanotti/disposition-effect-py/issues"
 "R package" = "https://marcozanotti.github.io/dispositionEffect/"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff", "mypy", "pandas>=2.0", "pyarrow>=14"]
-docs = ["mkdocs-material", "mkdocstrings[python]"]
+docs = ["zensical>=0.1.8", "mkdocstrings[python]"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/disposition_effect"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "docs", "tools", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]
+include = ["src", "tests", "docs", "tools", "README.md", "LICENSE", "CHANGELOG.md", "zensical.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

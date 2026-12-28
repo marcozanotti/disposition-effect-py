@@ -1,4 +1,4 @@
-# disposition-effect
+# disposition-effect <a href="https://marcozanotti.github.io/disposition-effect-py/"><img src="docs/images/logo.png" align="right" width="160" alt="disposition-effect logo"></a>
 
 Evaluate the presence of the disposition effect in the behaviour of an investor, based only on
 their transactions and on the market prices of the traded assets.
@@ -55,9 +55,10 @@ Inputs can be Polars or pandas data frames. Results are always Polars data frame
 | `disposition_effect`, `disposition_difference` | The formulas, on numbers or series |
 | `gains_losses` | Gains and losses at a single transaction, for advanced uses |
 
-Guides: [getting started](docs/guides/getting-started.md),
-[analysis of the disposition effect](docs/guides/analysis.md) and
-[disposition effect over time](docs/guides/time-series.md).
+The [website](https://marcozanotti.github.io/disposition-effect-py/) has the reference of all the functions and the guides:
+[getting started](https://marcozanotti.github.io/disposition-effect-py/guides/getting-started/),
+[analysis of the disposition effect](https://marcozanotti.github.io/disposition-effect-py/guides/analysis/) and
+[disposition effect over time](https://marcozanotti.github.io/disposition-effect-py/guides/time-series/).
 
 ## Differences from the R package
 
@@ -85,7 +86,7 @@ What changes:
 uv sync
 uv run pytest
 uv run ruff check . && uv run ruff format --check . && uv run mypy
-uv run --group docs mkdocs serve
+uv run --group docs zensical serve
 ```
 
 The reference results in `tests/reference` come from the R package. `manifest.json` records its

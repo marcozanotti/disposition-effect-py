@@ -1,0 +1,64 @@
+[project]
+site_name = "disposition-effect"
+site_url = "https://marcozanotti.github.io/disposition-effect-py/"
+site_description = "Analysis of the disposition effect on financial portfolios, in Python"
+site_author = "Lorenzo Mazzucchelli, Marco Zanotti"
+copyright = "Developed by Lorenzo Mazzucchelli and Marco Zanotti. MIT licence."
+repo_url = "https://github.com/marcozanotti/disposition-effect-py"
+repo_name = "marcozanotti/disposition-effect-py"
+nav = [
+  { "Home" = "index.md" },
+  { "Reference" = "reference.md" },
+  { "Guides" = [
+    { "Getting started" = "guides/getting-started.md" },
+    { "Analysis of the disposition effect" = "guides/analysis.md" },
+    { "Disposition effect over time" = "guides/time-series.md" },
+  ] },
+  { "Changelog" = "changelog.md" },
+  { "R package" = "https://marcozanotti.github.io/dispositionEffect/" },
+]
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+[project.theme]
+logo = "images/logo.png"
+favicon = "images/favicon.png"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.tabs",
+  "navigation.top",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.plugins.search]
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+show_root_heading = true
+show_source = false
+heading_level = 3
+
+[project.markdown_extensions]
+attr_list = {}
+tables = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.highlight = {}
+pymdownx.superfences = {}
+pymdownx.snippets.check_paths = true
