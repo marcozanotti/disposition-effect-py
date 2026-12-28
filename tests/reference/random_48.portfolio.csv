@@ -1,0 +1,9 @@
+investor,asset,quantity,price,datetime,type,RG_count,RL_count,PG_count,PL_count,RG_total,RL_total,PG_total,PL_total,RG_value,RL_value,PG_value,PL_value,RG_duration,RL_duration,PG_duration,PL_duration
+rnd,A.B,9,6,2021-03-08T11:30:00,positive,,,,,,,,,,,,,,,,
+rnd,A.B,9,6,2021-03-08T11:30:00,negative,0,0,0,3,0,0,0,9,0,0,0,-0.36944444444444441,0,0,0,63.5
+rnd,AB,2,6,2021-03-14T17:31:00,positive,,,,,,,,,,,,,,,,
+rnd,AB,2,6,2021-03-14T17:31:00,negative,0,0,0,2,0,0,0,4,0,0,0,-0.25,0,0,0,12.483333333333334
+rnd,A_B,-2.5,3,2021-03-14T23:31:00,positive,,,,,,,,,,,,,,,,
+rnd,A_B,-2.5,3,2021-03-14T23:31:00,negative,0,1,0,0,0,0.5,0,0,0,-0.050000000000000003,0,0,0,7.0166666666666666,0,0
+rnd,B,3,6,2021-03-14T17:31:00,positive,,,,,,,,,,,,,,,,
+rnd,B,3,6,2021-03-14T17:31:00,negative,0,1,0,2,0,1,0,7,0,-0.30416666666666664,0,-0.60833333333333328,0,0,0,12.483333333333334

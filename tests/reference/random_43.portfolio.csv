@@ -1,0 +1,4 @@
+investor,asset,quantity,price,datetime,RG_count,RL_count,PG_count,PL_count,RG_total,RL_total,PG_total,PL_total,RG_value,RL_value,PG_value,PL_value,RG_duration,RL_duration,PG_duration,PL_duration
+rnd,A.B,-0.5,6,2021-03-22T16:32:00,1,1,2,0,1.5,0.5,3,0,0.10928143712574852,-0.070359281437125734,0.43769906994521596,0,145.01666666666668,145.01666666666668,70,0
+rnd,AB,-3,5,2021-03-21T16:32:00,0,1,0,2,0,2,0,4,0,-0.055555555555555552,0,-0.5,0,112.01666666666667,0,70
+rnd,B,-0.5,5.8181818181818183,2021-03-08T11:30:00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

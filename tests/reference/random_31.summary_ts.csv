@@ -1,0 +1,8 @@
+investor,stat,DETs_count,DEts_count
+rnd,Min,-0.25,-1
+rnd,Q1,0,0
+rnd,Median,0,0
+rnd,Q3,0,0
+rnd,Mean,-0.014705882352941176,-0.044117647058823532
+rnd,Max,0,0.25
+rnd,StDev,0.060633906259083242,0.25364982809794617

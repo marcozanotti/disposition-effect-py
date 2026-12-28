@@ -1,0 +1,3 @@
+investor,asset,quantity,price,datetime,RG_count,RL_count,PG_count,PL_count
+rnd,AB,9.5,4.2631578947368425,2021-03-08T16:50:00,0,2,0,3
+rnd,B,-4.5,5,2021-03-08T11:40:00,1,1,3,0

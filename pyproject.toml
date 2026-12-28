@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "disposition-effect"
+version = "0.1.0"
+description = "Analysis of the disposition effect on financial portfolios"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Lorenzo Mazzucchelli" }, { name = "Marco Zanotti" }]
+keywords = ["disposition effect", "behavioral finance", "portfolio", "polars"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Typing :: Typed",
+]
+dependencies = [
+    "polars>=1.32.3",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+pandas = ["pandas>=2.0", "pyarrow>=14"]
+
+[project.urls]
+Repository = "https://github.com/marcozanotti/disposition-effect-py"
+Issues = "https://github.com/marcozanotti/disposition-effect-py/issues"
+"R package" = "https://marcozanotti.github.io/dispositionEffect/"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff", "mypy", "pandas>=2.0", "pyarrow>=14"]
+docs = ["mkdocs-material", "mkdocstrings[python]"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/disposition_effect"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "docs", "tools", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["pandas.*"]
+ignore_missing_imports = true

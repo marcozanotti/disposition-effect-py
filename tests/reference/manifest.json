@@ -1,0 +1,1400 @@
+{
+  "r_package_version": "1.0.2",
+  "r_package_commit": "278ea50d9596c56d8f02270b9f1306a1897c5c55",
+  "r_package_modified": false,
+  "cases": [
+    {
+      "name": "investor_none",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "none"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_count",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "count"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_total",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "total"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_value",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "value"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_duration",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "duration"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_all",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_noshort",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_inexact",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_5mins",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "5 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_60mins",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_20hours",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "20 hours"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_3days",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "3 days"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_30days",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "30 days"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_threshold_1weeks",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_threshold": "1 weeks"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_driven",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_ts_count",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "count",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_tsassets_count",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "count",
+        "time_series_DE": true,
+        "assets_time_series_DE": ["LSUG", "ACO"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_ts_value",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_tsassets_value",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "time_series_DE": true,
+        "assets_time_series_DE": ["LSUG", "ACO"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_ts_all",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "investor_tsassets_all",
+      "data": "investor",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true,
+        "assets_time_series_DE": ["LSUG", "ACO"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_44382_inexact",
+      "data": "deanalysis:44382",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_44382_ts",
+      "data": "deanalysis:44382",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_44382_driven",
+      "data": "deanalysis:44382",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_44382_noshort60",
+      "data": "deanalysis:44382",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_46Z68_inexact",
+      "data": "deanalysis:46Z68",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_46Z68_ts",
+      "data": "deanalysis:46Z68",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_46Z68_driven",
+      "data": "deanalysis:46Z68",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_46Z68_noshort60",
+      "data": "deanalysis:46Z68",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_4Q17Z_inexact",
+      "data": "deanalysis:4Q17Z",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_4Q17Z_ts",
+      "data": "deanalysis:4Q17Z",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_4Q17Z_driven",
+      "data": "deanalysis:4Q17Z",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_4Q17Z_noshort60",
+      "data": "deanalysis:4Q17Z",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_62NQ8_inexact",
+      "data": "deanalysis:62NQ8",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_62NQ8_ts",
+      "data": "deanalysis:62NQ8",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_62NQ8_driven",
+      "data": "deanalysis:62NQ8",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_62NQ8_noshort60",
+      "data": "deanalysis:62NQ8",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_743Q1_inexact",
+      "data": "deanalysis:743Q1",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_743Q1_ts",
+      "data": "deanalysis:743Q1",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_743Q1_driven",
+      "data": "deanalysis:743Q1",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_743Q1_noshort60",
+      "data": "deanalysis:743Q1",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_784ZZ_inexact",
+      "data": "deanalysis:784ZZ",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_784ZZ_ts",
+      "data": "deanalysis:784ZZ",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_784ZZ_driven",
+      "data": "deanalysis:784ZZ",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_784ZZ_noshort60",
+      "data": "deanalysis:784ZZ",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_8ZQ32_inexact",
+      "data": "deanalysis:8ZQ32",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_8ZQ32_ts",
+      "data": "deanalysis:8ZQ32",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_8ZQ32_driven",
+      "data": "deanalysis:8ZQ32",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_8ZQ32_noshort60",
+      "data": "deanalysis:8ZQ32",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ31Q_inexact",
+      "data": "deanalysis:QZ31Q",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ31Q_ts",
+      "data": "deanalysis:QZ31Q",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ31Q_driven",
+      "data": "deanalysis:QZ31Q",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ31Q_noshort60",
+      "data": "deanalysis:QZ31Q",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ621_inexact",
+      "data": "deanalysis:QZ621",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ621_ts",
+      "data": "deanalysis:QZ621",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ621_driven",
+      "data": "deanalysis:QZ621",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZ621_noshort60",
+      "data": "deanalysis:QZ621",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZNZN_inexact",
+      "data": "deanalysis:QZNZN",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZNZN_ts",
+      "data": "deanalysis:QZNZN",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZNZN_driven",
+      "data": "deanalysis:QZNZN",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "de_QZNZN_noshort60",
+      "data": "deanalysis:QZNZN",
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "60 mins"
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_01",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_02",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 1
+    },
+    {
+      "name": "random_03",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_04",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["AB", "A_B"]
+      },
+      "missing_price_warnings": 1
+    },
+    {
+      "name": "random_05",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["AB", "B"]
+      },
+      "missing_price_warnings": 1
+    },
+    {
+      "name": "random_06",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_07",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_08",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_09",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["AB", "B"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_10",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "1 days",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_11",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["Z1", "A_B", "a"]
+      },
+      "missing_price_warnings": 21
+    },
+    {
+      "name": "random_12",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_13",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["A.B", "AB", "Z1"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_14",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "1 days",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_15",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_16",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 19
+    },
+    {
+      "name": "random_17",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_18",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_19",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_20",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "count",
+        "allow_short": false,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["B", "AB"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_21",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_22",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_23",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["B", "AB"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_24",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_25",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "1 days",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_26",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_27",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["B", "AB"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_28",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_29",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_30",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_31",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "count",
+        "allow_short": false,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_32",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_33",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_34",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_35",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true
+      },
+      "missing_price_warnings": 2
+    },
+    {
+      "name": "random_36",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_37",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_38",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_39",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "count",
+        "allow_short": false,
+        "time_threshold": "10 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["A.B", "B", "AB"]
+      },
+      "missing_price_warnings": 14
+    },
+    {
+      "name": "random_40",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_41",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_42",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["A.B", "B"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_43",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "1 days",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_44",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_45",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_46",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_47",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_48",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 3
+    },
+    {
+      "name": "random_49",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["A_B", "A.B"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_50",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["B", "AB"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_51",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "value",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_52",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_53",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "count",
+        "allow_short": true,
+        "time_threshold": "1 days",
+        "exact_market_prices": true,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_54",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_55",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "0 mins",
+        "exact_market_prices": false
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_56",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "0 mins",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 17
+    },
+    {
+      "name": "random_57",
+      "data": null,
+      "tz": "Europe/Rome",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_58",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "2 hours",
+        "exact_market_prices": false,
+        "time_series_DE": true
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_59",
+      "data": null,
+      "tz": "UTC",
+      "args": {
+        "method": "all",
+        "allow_short": true,
+        "time_threshold": "10 mins",
+        "exact_market_prices": false,
+        "time_series_DE": true,
+        "assets_time_series_DE": ["B", "AB"]
+      },
+      "missing_price_warnings": 0
+    },
+    {
+      "name": "random_60",
+      "data": null,
+      "tz": "America/New_York",
+      "args": {
+        "method": "all",
+        "allow_short": false,
+        "time_threshold": "2 hours",
+        "exact_market_prices": true,
+        "portfolio_driven_DE": true
+      },
+      "missing_price_warnings": 6
+    }
+  ]
+}

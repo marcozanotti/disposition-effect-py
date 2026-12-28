@@ -1,0 +1,4 @@
+investor,asset,quantity,price,datetime,RG_value,RL_value,PG_value,PL_value
+rnd,A.B,2.5,2,2021-03-14T08:32:00,0.21568627450980393,0,0.31372549019607848,0
+rnd,AB,2,4,2021-03-14T08:32:00,0,0,0,0
+rnd,B,-2.5,4,2021-03-11T07:32:00,0,-0.1875,0,-0.0625

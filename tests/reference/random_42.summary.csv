@@ -1,0 +1,9 @@
+investor,stat,DE_value
+rnd,Min,-0.75
+rnd,Q1,-0.375
+rnd,Median,0
+rnd,Q3,0.20370370370370366
+rnd,Mean,-0.11419753086419755
+rnd,Max,0.40740740740740733
+rnd,StDev,0.58709350509266711
+rnd,N,3
