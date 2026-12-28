@@ -15,13 +15,19 @@ package.
 
 ## Installation
 
-The package is not on PyPI yet. Install it from GitHub:
+Install the released version from [PyPI](https://pypi.org/project/dispositionEffect/):
+
+```bash
+pip install dispositionEffect
+
+# to also use pandas data frames as input
+pip install "dispositionEffect[pandas]"
+```
+
+Or the development version from GitHub:
 
 ```bash
 pip install "git+https://github.com/marcozanotti/disposition-effect-py"
-
-# to also use pandas data frames as input
-pip install "dispositionEffect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
 ```
 
 It requires Python 3.11 or later.

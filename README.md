@@ -1,4 +1,4 @@
-# dispositionEffect <a href="https://marcozanotti.github.io/disposition-effect-py/"><img src="docs/images/logo.png" align="right" width="160" alt="dispositionEffect logo"></a>
+# dispositionEffect <a href="https://marcozanotti.github.io/disposition-effect-py/"><img src="https://marcozanotti.github.io/disposition-effect-py/images/logo.png" align="right" width="160" alt="dispositionEffect logo"></a>
 
 Evaluate the presence of the disposition effect in the behaviour of an investor, based only on
 their transactions and on the market prices of the traded assets.
@@ -13,13 +13,19 @@ package.
 
 ## Installation
 
-The package is not on PyPI yet. Install it from GitHub:
+Install the released version from [PyPI](https://pypi.org/project/dispositionEffect/):
+
+```bash
+pip install dispositionEffect
+
+# to also use pandas data frames as input
+pip install "dispositionEffect[pandas]"
+```
+
+Or the development version from GitHub:
 
 ```bash
 pip install "git+https://github.com/marcozanotti/disposition-effect-py"
-
-# to also use pandas data frames as input
-pip install "dispositionEffect[pandas] @ git+https://github.com/marcozanotti/disposition-effect-py"
 ```
 
 It requires Python 3.11 or later.
